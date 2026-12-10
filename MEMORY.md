@@ -1,7 +1,7 @@
 # MEMORY: StandbAI Backend API (`BE-FORGEHACK-2026`)
 
 > ## Language rule (read first)
-> **Always use English** in this repository: code, comments, docstrings, API values and error messages, OpenAPI tags, docs, commit messages, and every explanation written by an AI assistant. ForgeHacks is an international Project judged in English.
+> **Always use English** in this repository: code, comments, docstrings, API values and error messages, OpenAPI tags, docs, commit messages, and every explanation written by an AI assistant. StandbAI is an international Project judged in English.
 > Allowed exceptions: stable data slugs (e.g. `hutan_sebangau`, `karhutla_riau`); proper nouns (places; agencies such as BMKG, PVMBG, BPBD, BNPB); official Indonesian terms carried with an English gloss (e.g. ISPU `official_name_id: "Tidak Sehat"` next to `code: "unhealthy"`; "Level III, Siaga (Watch)").
 
 Shared memory for people and coding agents working on the backend. Keep **Progress** and the **Decision log** current. Tasks live in [`PRD.md`](PRD.md); the data model is in [`ERD.md`](ERD.md); datasets are in [`docs/DATASETS.md`](docs/DATASETS.md).
@@ -9,7 +9,7 @@ Shared memory for people and coding agents working on the backend. Keep **Progre
 ---
 
 ## 1. Competition essentials
-- **ForgeHacks Online 2026**, track **AI + Climate**: "Build an AI-powered solution that helps people understand environmental changes, prepare for climate impacts, use resources wisely, or create resilient systems."
+- **StandbAI**, track **AI + Climate**: "Build an AI-powered solution that helps people understand environmental changes, prepare for climate impacts, use resources wisely, or create resilient systems."
 - **Submission locks Sat Oct 10, 12:00 PM ET = 23:00 WIB.** Feature freeze 18:00 WIB.
 - **Judges test the live link.** The API must be deployed, CORS-correct and honest about what is real versus example data.
 - **Judging:** impact · technical & AI use ("AI does useful work; explain how and why") · innovation · execution & completeness · presentation, 20% each.
@@ -116,5 +116,5 @@ flowchart LR
 
 ## 9. Links
 - Frontend: https://github.com/ITHACKITS/FE-FORGEHACK-2026 · AI: https://github.com/ITHACKITS/AI-FORGEHACK-2026
-- Devpost: https://forgehacks-2026.devpost.com
+- Devpost: https://StandbAI-2026.devpost.com
 - Live API: *add the Cloud Run URL after BE-01.* · Telegram bot: *add after BE-11.*
