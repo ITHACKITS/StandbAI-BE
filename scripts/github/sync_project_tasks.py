@@ -2,7 +2,7 @@ import json
 import subprocess
 
 GH = r"C:\Users\arya4\AppData\Local\Microsoft\WinGet\Links\gh.exe"
-REPO = "nyarikerja/JOINTS2026"
+REPO = "nyarikerja/HELALOKA"
 PROJECT_ID = "PVT_kwDOFBBJ5M4BlWtI"
 FIELD_STATUS = "PVTSSF_lADOFBBJ5M4BlWtIzhkD530"
 

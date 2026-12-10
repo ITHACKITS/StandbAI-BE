@@ -2,7 +2,7 @@
 scripts/github/populate_via_rest.py
 
 Membuat 3 issue yang belum terbuat menggunakan REST API murni
-(POST /repos/nyarikerja/JOINTS2026/issues), bukan GraphQL,
+(POST /repos/nyarikerja/HELALOKA/issues), bukan GraphQL,
 sehingga bebas dari batasan secondary rate limit GraphQL.
 Kemudian mendaftarkannya ke Project 1.
 """
@@ -14,7 +14,7 @@ import time
 
 PROJECT_NUMBER = 1
 PROJECT_OWNER = "nyarikerja"
-REPO = "nyarikerja/JOINTS2026"
+REPO = "nyarikerja/HELALOKA"
 MILESTONE_NUMBER = 3  # Sprint 3 - Integrasi & QA
 DUE_DATE = "2026-10-14"
 
@@ -66,7 +66,7 @@ Profil keahlian tim (Fisika Atmosfer/ML, Backend/Spasial, UX/GIS), ringkasan pes
         "pic": "Semua",
         "priority": "P0",
         "body": """### Alokasi: Final Polish & Latihan | PIC: Semua
-**Framework:** Checklist Juara JOINTS 2026  
+**Framework:** Checklist Juara HELALOKA  
 **Tujuan:** Memastikan presentasi sempurna secara visual, teknis, dan tepat waktu dalam batas 11 menit 30 detik (safety buffer 30 detik).
 
 **Daftar Periksa Akhir Sebelum Ekspor PDF:**
@@ -88,7 +88,7 @@ def main():
         priority = item["priority"]
 
         print(f"\n[{idx}/3] Membuat issue via REST: {title}", flush=True)
-        # Gunakan gh api -X POST repos/nyarikerja/JOINTS2026/issues
+        # Gunakan gh api -X POST repos/nyarikerja/HELALOKA/issues
         payload = {
             "title": title,
             "body": body,

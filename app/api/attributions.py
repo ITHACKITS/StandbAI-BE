@@ -13,7 +13,7 @@ router = APIRouter(tags=["attributions"])
 def get_attributions():
     return {
         "project": "UdaraSiaga",
-        "description": "Simulator Sebaran Abu Vulkanik dan Asap Karhutla - JOINTS UGM 2026",
+        "description": "Simulator Sebaran Abu Vulkanik dan Asap Karhutla - HELALOKA",
         "attributions": [
             {
                 "source": "WorldPop (School of Geography and Environmental Science, University of Southampton)",

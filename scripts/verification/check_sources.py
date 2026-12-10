@@ -21,7 +21,7 @@ DOCS_DIR.mkdir(parents=True, exist_ok=True)
 SOURCES_MD = DOCS_DIR / "SOURCES.md"
 
 IS_OFFLINE = os.environ.get("UDARASIAGA_OFFLINE") == "1"
-USER_AGENT = "UdaraSiaga-SourceChecker/1.0 (JOINTS2026 UGM Hackathon; contact@udarasiaga.id)"
+USER_AGENT = "UdaraSiaga-SourceChecker/1.0 (HELALOKA UGM Hackathon; contact@udarasiaga.id)"
 
 # Load .env manual jika ada tanpa mengekspos
 ENV_FILE = BACKEND_DIR / ".env"

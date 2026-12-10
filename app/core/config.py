@@ -56,7 +56,7 @@ class Settings:
     API_V1_STR: str = "/api"
     DESCRIPTION: str = (
         "Simulator sebaran abu gunung meletus dan asap kebakaran hutan "
-        "untuk Hackathon JOINTS UGM 2026. Aplikasi ini simulasi untuk kesiapsiagaan, BUKAN peringatan resmi."
+        "untuk HELALOKA. Aplikasi ini simulasi untuk kesiapsiagaan, BUKAN peringatan resmi."
     )
     OFFLINE: bool = os.environ.get("UDARASIAGA_OFFLINE", "1") == "1"
     FIRMS_MAP_KEY: str | None = os.environ.get("FIRMS_MAP_KEY")

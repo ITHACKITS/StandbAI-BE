@@ -5,7 +5,7 @@ Menambahkan 3 item tersisa:
 - Slide 12
 - Appendix A1-A4
 - Checklist Juara & Latihan
-ke repo nyarikerja/JOINTS2026 dan mendaftarkannya ke GitHub Project 1
+ke repo nyarikerja/HELALOKA dan mendaftarkannya ke GitHub Project 1
 dengan delay antar-panggilan agar aman dari secondary rate limit.
 """
 
@@ -15,7 +15,7 @@ import time
 
 PROJECT_NUMBER = 1
 PROJECT_OWNER = "nyarikerja"
-REPO = "nyarikerja/JOINTS2026"
+REPO = "nyarikerja/HELALOKA"
 MILESTONE = "Sprint 3 - Integrasi & QA"
 DUE_DATE = "2026-10-14"
 
@@ -67,7 +67,7 @@ Profil keahlian tim (Fisika Atmosfer/ML, Backend/Spasial, UX/GIS), ringkasan pes
         "pic": "Semua",
         "priority": "P0",
         "body": """### Alokasi: Final Polish & Latihan | PIC: Semua
-**Framework:** Checklist Juara JOINTS 2026  
+**Framework:** Checklist Juara HELALOKA  
 **Tujuan:** Memastikan presentasi sempurna secara visual, teknis, dan tepat waktu dalam batas 11 menit 30 detik (safety buffer 30 detik).
 
 **Daftar Periksa Akhir Sebelum Ekspor PDF:**

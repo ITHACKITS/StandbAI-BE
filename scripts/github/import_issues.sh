@@ -35,7 +35,7 @@ mk() {
 }
 
 # ---------- Sprint 1 ----------
-mk "Registrasi tim ke JOINTS UGM" "$S1" "area:setup,P0" "Semua (Arya submit) | 8 Okt"
+mk "Registrasi tim ke HELALOKA" "$S1" "area:setup,P0" "Semua (Arya submit) | 8 Okt"
 mk "Finalisasi judul, GSM, dan tema" "$S1" "area:setup,P0" "Semua | 7 Okt"
 mk "Setup repo, branch protection, PR template, .env.example" "$S1" "area:setup,P0" "Arya | 7 Okt"
 mk "Tulis kontrak API (/simulate, /events, /schools, /hospitals) di docs/api-contract.md" "$S1" "area:setup,P0" "Arya + Bokem | 7 Okt"

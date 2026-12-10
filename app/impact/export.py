@@ -322,7 +322,7 @@ def generate_printable_html(export_data: Dict[str, Any]) -> str:
   </div>
 
   <div class="footer">
-    <div>Dicetak secara otomatis oleh Platform UdaraSiaga Indonesia &bull; Universitas Gadjah Mada (JOINTS 2026).</div>
+    <div>Dicetak secara otomatis oleh Platform UdaraSiaga Indonesia &bull; Universitas Gadjah Mada (HELALOKA).</div>
     <div>Sumber Sains Otoritatif: PVMBG Badan Geologi &bull; BMKG &bull; NASA FIRMS &bull; Kemenkes RI &bull; OpenStreetMap</div>
   </div>
 </body>

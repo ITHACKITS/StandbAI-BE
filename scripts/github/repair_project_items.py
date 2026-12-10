@@ -13,17 +13,17 @@ PROJECT_OWNER = "nyarikerja"
 
 REPAIRS = [
     {
-        "url": "https://github.com/nyarikerja/JOINTS2026/issues/63",
+        "url": "https://github.com/nyarikerja/HELALOKA/issues/63",
         "priority": "P0",
         "pic": "Anggota 1 (Lead Presenter)"
     },
     {
-        "url": "https://github.com/nyarikerja/JOINTS2026/issues/64",
+        "url": "https://github.com/nyarikerja/HELALOKA/issues/64",
         "priority": "P1",
         "pic": "Anggota 3 (Business & Q&A Defense Anchor)"
     },
     {
-        "url": "https://github.com/nyarikerja/JOINTS2026/issues/65",
+        "url": "https://github.com/nyarikerja/HELALOKA/issues/65",
         "priority": "P1",
         "pic": "Anggota 3 (Business & Q&A Defense Anchor)"
     }

@@ -18,7 +18,7 @@ import httpx
 SCRIPT_DIR = Path(__file__).resolve().parent
 BACKEND_DIR = Path(__file__).resolve().parents[2]
 EVENTS_DIR = BACKEND_DIR / "data" / "events"
-USER_AGENT = "UdaraSiaga-EnsembleSnapshot/1.0 (JOINTS2026 UGM Hackathon)"
+USER_AGENT = "UdaraSiaga-EnsembleSnapshot/1.0 (HELALOKA UGM Hackathon)"
 
 PRESSURE_LEVELS = ["1000hPa", "850hPa", "700hPa", "500hPa", "250hPa", "100hPa", "50hPa"]
 SURFACE_VARS = ["wind_speed_10m", "wind_direction_10m", "wind_speed_80m", "wind_speed_100m", "wind_speed_120m", "precipitation"]

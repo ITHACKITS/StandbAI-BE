@@ -46,7 +46,7 @@ mutation {
       { id: "be871920", name: "UI/UX", color: PURPLE, description: "Desain Antarmuka & Prototipe" },
       { id: "c9cab9bb", name: "Deck", color: YELLOW, description: "Pitch Deck Presentasi" },
       { id: "36950219", name: "Video", color: PINK, description: "Video Demonstrasi YouTube" },
-      { id: "d7d52294", name: "Proposal", color: GREEN, description: "Proposal Solusi JOINTS 2026" },
+      { id: "d7d52294", name: "Proposal", color: GREEN, description: "Proposal Solusi HELALOKA" },
       { id: "cdadfc67", name: "QA", color: BLUE, description: "Quality Assurance & Uji Validasi" },
       { id: "d1648b0b", name: "Bug", color: RED, description: "Perbaikan Bug & Error" }
     ]

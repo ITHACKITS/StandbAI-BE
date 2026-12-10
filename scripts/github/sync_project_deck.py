@@ -139,7 +139,7 @@ def main():
         title = it["title"]
         prio = it["priority"]
         pic = it["pic"]
-        url = f"https://github.com/nyarikerja/JOINTS2026/issues/{num}"
+        url = f"https://github.com/nyarikerja/HELALOKA/issues/{num}"
 
         curr = existing.get(num)
         is_new = curr is None

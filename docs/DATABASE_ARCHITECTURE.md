@@ -337,7 +337,7 @@ pie title Distribusi Fasilitas Publik Nasional di Basis Data (2.039 Titik)
 
 ## 6. Verifikasi Kinerja & Hasil Tolok Ukur (Benchmark)
 
-Rangkaian pengujian otomatis pada berkas [tests/test_database.py](file:///c:/Users/arya4/JOINTS2026/backend/tests/test_database.py) memverifikasi metrik operasional berikut:
+Rangkaian pengujian otomatis pada berkas [tests/test_database.py](file:///c:/Users/arya4/HELALOKA/backend/tests/test_database.py) memverifikasi metrik operasional berikut:
 
 ```mermaid
 gantt

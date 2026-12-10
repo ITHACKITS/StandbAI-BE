@@ -20,7 +20,7 @@ import httpx
 SCRIPT_DIR = Path(__file__).resolve().parent
 BACKEND_DIR = Path(__file__).resolve().parents[2]
 EVENTS_DIR = BACKEND_DIR / "data" / "events"
-USER_AGENT = "UdaraSiaga-FIRMSDownloader/1.0 (JOINTS2026 UGM Hackathon)"
+USER_AGENT = "UdaraSiaga-FIRMSDownloader/1.0 (HELALOKA UGM Hackathon)"
 
 # Load .env
 ENV_FILE = BACKEND_DIR / ".env"

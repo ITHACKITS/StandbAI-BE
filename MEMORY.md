@@ -1,7 +1,7 @@
 # MEMORY: StandbAI Backend API (`BE-FORGEHACK-2026`)
 
 > ## Language rule (read first)
-> **Always use English** in this repository: code, comments, docstrings, API values and error messages, OpenAPI tags, docs, commit messages, and every explanation written by an AI assistant. ForgeHacks is an international hackathon judged in English.
+> **Always use English** in this repository: code, comments, docstrings, API values and error messages, OpenAPI tags, docs, commit messages, and every explanation written by an AI assistant. ForgeHacks is an international Project judged in English.
 > Allowed exceptions: stable data slugs (e.g. `hutan_sebangau`, `karhutla_riau`); proper nouns (places; agencies such as BMKG, PVMBG, BPBD, BNPB); official Indonesian terms carried with an English gloss (e.g. ISPU `official_name_id: "Tidak Sehat"` next to `code: "unhealthy"`; "Level III, Siaga (Watch)").
 
 Shared memory for people and coding agents working on the backend. Keep **Progress** and the **Decision log** current. Tasks live in [`PRD.md`](PRD.md); the data model is in [`ERD.md`](ERD.md); datasets are in [`docs/DATASETS.md`](docs/DATASETS.md).

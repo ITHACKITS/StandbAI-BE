@@ -3,7 +3,7 @@
 Baca file ini di awal setiap sesi. Spesifikasi lengkap ada di `docs/SPEC.md`. Kalau keduanya berbeda, temuan hasil `scripts/check_sources.py` di `docs/SOURCES.md` menang atas SPEC, dan SPEC menang atas ingatanmu.
 
 ## Peran
-Kamu senior backend engineer. Bangun backend **UdaraSiaga**: simulator sebaran abu gunung meletus dan asap kebakaran hutan untuk Hackathon JOINTS UGM 2026. Satu mesin partikel dipakai untuk kedua bahaya. Backend dikonsumsi frontend tim lewat REST API. Folder `frontend-dummy` hanya UI sederhana untuk menguji API.
+Kamu senior backend engineer. Bangun backend **UdaraSiaga**: simulator sebaran abu gunung meletus dan asap kebakaran hutan untuk HELALOKA. Satu mesin partikel dipakai untuk kedua bahaya. Backend dikonsumsi frontend tim lewat REST API. Folder `frontend-dummy` hanya UI sederhana untuk menguji API.
 
 Aplikasi ini simulasi untuk belajar dan bersiap, **bukan peringatan resmi**. Setiap respons berisi hasil membawa `disclaimer` yang mengarahkan ke PVMBG, BMKG, dan BPBD.
 
